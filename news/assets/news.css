@@ -73,6 +73,8 @@ table.models{border-collapse:collapse;width:100%;font-size:13.5px}
 .models th{font:700 11px/1 var(--mono);letter-spacing:1px;text-transform:uppercase;color:var(--dim)}
 
 .story-overlay{position:fixed;inset:0;background:#000b;z-index:9;display:grid;place-items:center;padding:20px}
+.story-overlay[hidden]{display:none}
+.briefing[hidden]{display:none}
 .story{background:var(--bg);max-width:720px;width:100%;max-height:86vh;overflow:auto;padding:34px;border:1px solid var(--line)}
 .story h2{font:700 30px/1.2 var(--serif);margin-bottom:8px}
 .story .summary{font:400 16.5px/1.7 var(--serif);margin:14px 0}
